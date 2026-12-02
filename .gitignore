@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local data and training artifacts
+/dataset/*
+!/dataset/data.yaml
+/outputs/
+/runs/
+*.pt
+*.pth
+*.onnx
+*.cache
+.ipynb_checkpoints/
+
+# Course handout
+/MTDDH_關鍵點偵測作業.pdf
