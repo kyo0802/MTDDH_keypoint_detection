@@ -20,5 +20,7 @@ wheels/
 *.cache
 .ipynb_checkpoints/
 
-# Course handout
-/MTDDH_關鍵點偵測作業.pdf
+# Local presentations and PDFs
+*.ppt
+*.pptx
+*.pdf
