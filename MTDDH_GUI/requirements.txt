@@ -1,0 +1,7 @@
+torch
+torchvision
+opencv-python
+numpy
+pillow
+ultralytics>=8.4,<9
+scipy

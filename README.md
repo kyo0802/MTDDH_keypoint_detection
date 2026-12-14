@@ -21,6 +21,12 @@ uv pip install --python .venv/Scripts/python.exe --no-deps mmpose==1.3.2
 
 預設直接載入本機 G9 權重，依序執行即可查看資料、訓練曲線、評估和錯誤案例。展示時可單獨執行最後的 DEMO。若需重新訓練，將 RUN_TRAINING 設成 True 再依序執行。
 
+預訓練權重放在 `weights/pretrained/`，訓練輸出在 `outputs/`。
+
+## Demo GUI
+
+期末 Demo 評分程式在 [MTDDH_GUI](MTDDH_GUI/README.md)，使用 G9 權重，詳見該資料夾的說明。
+
 ## 實驗紀錄
 
 G9 使用 640 px 訓練，704 px 搭配水平翻轉推論。347 張 test 影像的 MMPose PCK@0.05 為 87.01%，NME 為 0.02950，Pose mAP50–95 為 0.9931。

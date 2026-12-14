@@ -24,3 +24,9 @@ wheels/
 *.ppt
 *.pptx
 *.pdf
+
+# Notebook backups
+*.backup*.ipynb
+
+# Grader scratch output
+mtddh_grader_*/
