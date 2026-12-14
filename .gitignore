@@ -30,3 +30,6 @@ wheels/
 
 # Grader scratch output
 mtddh_grader_*/
+
+# Demo GUI weights are tracked so the GUI runs after clone
+!/MTDDH_GUI/weights/*.pt
